@@ -1,0 +1,13 @@
+.links li:hover{
+    color:white;
+}
+.responsive-li:hover{
+    background-color: rgba(128, 128, 128, 0.194);
+    border-radius: 10px;
+    color: white;
+}
+* {
+  box-sizing: border-box;
+}
+
+  

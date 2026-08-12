@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.links .active{
+    background-image:  linear-gradient(to right, oklch(70.5% .213 47.604), oklch(64.6% .222 41.116));
+    border-radius: 30px;
+    color: white;
+}
+.responsive .active{
+    border: 2px solid hsla(25, 97%, 31%);
+    border-radius: 10px;
+    background-color: hsla(25, 97%, 31%, 0.247);
+    color:oklch(70.5% .213 47.604) ;
+}
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+ 
+}
